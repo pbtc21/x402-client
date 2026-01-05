@@ -1,0 +1,47 @@
+{
+  "name": "x402-client",
+  "version": "1.0.0",
+  "description": "Client SDK for calling x402 payment-gated endpoints on Stacks",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target node && tsc --emitDeclarationOnly",
+    "test": "bun test",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "x402",
+    "stacks",
+    "stx",
+    "bitcoin",
+    "payments",
+    "api",
+    "sdk"
+  ],
+  "author": "pbtc21",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pbtc21/x402-client"
+  },
+  "dependencies": {
+    "@stacks/transactions": "^7.3.1",
+    "@stacks/wallet-sdk": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
