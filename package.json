@@ -1,6 +1,9 @@
 {
-  "name": "x402-client",
+  "name": "@pbtc21/x402-client",
   "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Client SDK for calling x402 payment-gated endpoints on Stacks",
   "main": "dist/index.js",
   "module": "dist/index.mjs",

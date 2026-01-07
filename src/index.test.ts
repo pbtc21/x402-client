@@ -39,7 +39,7 @@ describe("X402Client", () => {
   test("gets quote without paying", async () => {
     const client = createClient({ mnemonic: TEST_MNEMONIC });
     const quote = await client.quote(
-      "https://coin-refill.p-d07.workers.dev/refill",
+      "https://refill.pbtc21.dev/refill",
       {
         method: "POST",
         body: {
@@ -64,7 +64,7 @@ describe("Live endpoint test (costs STX!)", () => {
     });
 
     const result = await client.call(
-      "https://coin-refill.p-d07.workers.dev/refill",
+      "https://refill.pbtc21.dev/refill",
       {
         method: "POST",
         body: {

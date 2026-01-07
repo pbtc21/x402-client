@@ -11,7 +11,7 @@ import type {
 } from "./types";
 import { createPaymentTransaction } from "./wallet";
 
-const DEFAULT_REGISTRY = "https://x402-registry.p-d07.workers.dev";
+const DEFAULT_REGISTRY = "https://registry.pbtc21.dev";
 
 export class X402Client {
   private config: Required<X402ClientConfig>;
@@ -35,7 +35,7 @@ export class X402Client {
    * @example
    * ```ts
    * const client = new X402Client({ mnemonic: "..." });
-   * const result = await client.call("https://coin-refill.p-d07.workers.dev/refill", {
+   * const result = await client.call("https://refill.pbtc21.dev/refill", {
    *   method: "POST",
    *   body: { token: "STX", amount: 1000000, recipient: "SP..." }
    * });
